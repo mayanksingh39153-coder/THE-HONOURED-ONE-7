@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 100%;
+      height: 100vh;
+      background: linear-gradient(135deg, #7ac3fb, #fdfdff, #b3e5fc);
+      border: 5px solid black;
+      display: flex;
+    }
+
+    .firstdivision {
+      width: 50%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      justify-content: center;
+    }
+
+    .seconddivison {
+      width: 50%;
+      height: 100vh;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      height: 20px;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background-color: #F2F6FF;
+      align-items: center;
+    }
+
+    .navlink {
+      text-decoration: none;
+      list-style: none;
+      display: flex;
+      gap: 50px;
+    }
+
+    .navlink a {
+      text-decoration: none;
+      color: black;
+      font-size: 15px;
+    }
+
+    .nav {
+      width: 70px;
+      height: 30px;
+      border-radius: 10px;
+    }
+
+    /* ===== About Section (Fixed & Anime Style) ===== */
+    .about-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      margin: 50px auto;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+      overflow: hidden;
+      padding: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .about-left {
+      flex: 1 1 70%;
+      padding-right: 30px;
+    }
+
+    .about-left h1 {
+      color: #00ffff;
+      font-family: 'Press Start 2P', cursive;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .about-left p {
+      color: #222;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      color: #ff6b6b;
+      font-weight: 600;
+    }
+
+    .about-right {
+      flex: 1 1 25%;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .image-box {
+      width: 50%;
+      aspect-ratio: 3/4;
+      border: 2px dashed rgba(0, 255, 255, 0.3);
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #64748b;
+      font-size: 13px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .image-box:hover {
+      border-color: #ff6b6b;
+      color: #ff6b6b;
+      transform: scale(1.05);
+    }
+
+    /* Glow animation */
+    @keyframes glow {
+      0% {
+        box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+      }
+      100% {
+        box-shadow: 0 0 40px rgba(255, 107, 107, 0.4);
+      }
+    }
+
+    /* Responsive layout */
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-left,
+      .about-right {
+        flex: 1 1 100%;
+        padding: 20px;
+        justify-content: center;
+      }
+
+      .image-box {
+        width: 100%;
+        margin: 100Px auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .about-left h1 {
+        font-size: 15px;
+      }
+
+      .about-left p {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="INDEX.HTML"><img src="Akatsuki-Logo-removebg-preview.png" alt="" style="width: 60px; height: 50px; cursor: pointer;"></a>
+    <ul class="navlink">
+      <li><a href="index.html">home</a></li>
+      <li><a href="CONTACT.HTML">contact us</a></li>
+      <li><a href="ABOUT US.HTML">about us</a></li>
+      <!-- <li><a href="SERVICE.HTML">services</a></li> -->
+      <li><a href="#ABOUT US">INTRO</a></li>
+    </ul>
+
+    <div class="but">
+      <button class="nav"><a href="sign in.html">signin</a> </button>
+      <button class="nav"><a href="login.html">login</a></button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="firstdivision">
+      <h1 style="text-align: center;">THE HONOURED ONE</h1>
+      <h1 style="color: black;">Where Legends Come Alive, Frame by Frame</h1>
+      <p style="color: rgb(17, 17, 17);">
+       Welcome to The Honoured One — your ultimate destination to stream the world’s best anime, absolutely free. <BR></BR>
+Dive into timeless classics, discover the latest episodes, and experience the magic of anime in HD — without ads, without limits.
+      <h1>💠 ✨ Watch. Feel. Honour the Story.
+🔥 100% Free | 🎥 HD Quality | ⚡ Fast Streaming</h1>
+      <P>Not just another anime site — this is where passion meets power. <BR></BR>
+        GO WATCH YOUR FAV HERO <BR></BR>
+        LEVEL UP WITH THEM <BR></BR>
+        KEEP GROWING
+      </p>
+    </div>
+
+    <div class="seconddivison">
+      <img src="Satoru_Gojo___-removebg-preview.png" alt="" style="width: 60%; height: 90%;">
+    </div>
+  </div>
+
+  <section class="about-container" id="ABOUT US">
+    <div class="about-left">
+      <h1>About Me</h1>
+      <p>
+        Hey there! I’m <span class="highlight">Mayank Singh</span> — a passionate learner, anime enthusiast, and future
+        developer. I believe in hard work, creativity, and continuous improvement. My life revolves around coding,
+        football, and anime — all of which fuel my motivation to push boundaries every day.
+      </p>
+      <div class="tags">
+        <span class="tag">#AnimeVibes</span>
+        <span class="tag">#FrontendDev</span>
+        <span class="tag">#DreamBig</span>
+      </div>
+    </div>
+
+    <div class="about-right">
+      
+      <div class="image-box">Your Image Here</div>
+    </div>
+  </section>
+</body>
+</html>

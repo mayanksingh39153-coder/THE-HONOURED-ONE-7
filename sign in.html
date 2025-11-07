@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In - The Honoured One</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #b3e5fc, #e3f2fd, #ffffff);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: linear-gradient(135deg, #7ac3fb, #b3d8ff);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar img {
+      width: 60px;
+      height: 50px;
+      transition: transform 0.3s ease;
+    }
+
+    .navbar img:hover {
+      transform: scale(1.1);
+    }
+
+    .navlink {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+    }
+
+    .navlink a {
+      text-decoration: none;
+      color: #0a2540;
+      font-weight: 500;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .navlink a:hover {
+      color: #004aad;
+    }
+
+    .but .nav {
+      background-color: #004aad;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 15px;
+      margin-left: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .but .nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .but .nav:hover {
+      background-color: #0077ff;
+    }
+
+    /* Main Container */
+    .container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #d9f1ff, #f7fbff);
+    }
+
+    form {
+      width: 350px;
+      background: rgba(255, 255, 255, 0.88);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      transition: none; /* No movement */
+    }
+
+    form h1 {
+      margin-bottom: 20px;
+      color: #004aad;
+      font-size: 28px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin: 10px 0 5px;
+      color: #004aad;
+      font-weight: 500;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="date"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #b3d8ff;
+      border-radius: 8px;
+      outline: none;
+      font-size: 14px;
+      transition: border 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input:focus {
+      border: 1px solid #0077ff;
+      box-shadow: 0 0 5px rgba(0, 119, 255, 0.5);
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #0077ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #005ad3;
+    }
+
+    .extra {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #0a2540;
+    }
+
+    .extra input {
+      margin-right: 5px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html"><img src="Akatsuki-Logo-removebg-preview.png" alt="Logo"></a>
+    <ul class="navlink">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="CONTACT.HTML">Contact Us</a></li>
+      <li><a href="ABOUT US.HTML">About Us</a></li>
+      <!-- <li><a href="SERVICE.HTML">Services</a></li> -->
+    </ul>
+    <div class="but">
+      <button class="nav"><a href="sign in.html">Sign In</a></button>
+      <button class="nav"><a href="login.html">Login</a></button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <form>
+      <h1>Sign In</h1>
+
+      <label for="fname">First Name</label>
+      <input type="text" id="fname" required>
+
+      <label for="lname">Last Name</label>
+      <input type="text" id="lname" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="pass">Password</label>
+      <input type="password" id="pass" required>
+
+      <label for="date">Date of Birth</label>
+      <input type="date" id="date">
+
+      <div class="extra">
+        <!-- <input type="checkbox" id="terms" required>
+        <label for="terms">I agree to the Terms & Conditions</label> -->
+      </div>
+
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+
+</body>
+</html>
